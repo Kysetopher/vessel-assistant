@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@chris/tokens": "https://github.com/Kysetopher/design-system/archive/2daf673f7f17d5e77ea0f01c6cbf20117a61fe5f.tar.gz",
-    "@chris/ui": "https://github.com/Kysetopher/ui/archive/b982d46.tar.gz",
+    "@chris/ui": "https://github.com/Kysetopher/ui/archive/9eb0619.tar.gz",
     "@fontsource-variable/inter": "^5.3.1",
     "@tailwindcss/vite": "^4.1.11",
     "@tauri-apps/api": "^2",
