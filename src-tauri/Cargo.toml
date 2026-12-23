@@ -1,0 +1,26 @@
+[package]
+name = "assistant"
+version = "0.1.0"
+description = "The local agent's chat window: conversations with the agent service, its cards (approvals, results, undo)"
+authors = ["Vessel"]
+edition = "2021"
+
+[lib]
+name = "assistant_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Dev builds: keep line numbers for backtraces, drop the rest of the debug info
+# (smaller target/, faster link). Dependencies get none.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

@@ -1,0 +1,34 @@
+{
+  "name": "assistant",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@chris/tokens": "https://github.com/Kysetopher/design-system/archive/2daf673f7f17d5e77ea0f01c6cbf20117a61fe5f.tar.gz",
+    "@chris/ui": "https://github.com/Kysetopher/ui/archive/b982d46.tar.gz",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@tailwindcss/vite": "^4.1.11",
+    "@tauri-apps/api": "^2",
+    "d3": "^7.9.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/d3": "^7.4.3",
+    "@types/node": "^22",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4"
+  }
+}
